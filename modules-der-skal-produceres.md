@@ -13,3 +13,6 @@
 
 ### show posts
      et modul der kan vise alle posts fra en bruger baseret på id.
+
+
+Du skal skrive en beskrivelse af hvert modul, med hvad det kræver, og hvad det giver tilbage, her i wikki, inden du opretter issues der kan løse din produktion.
