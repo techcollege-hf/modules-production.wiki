@@ -6,10 +6,10 @@
 error checking på datatyper.
 loope gennem userdata, og vis fornavn og efternavn i dom element med ID displayElement, check om der er buttonIf, hvis true lave en knap for bruger.
 
-##showUser(myUser,displayElement,returnButton)
-   myUser: dataobject med user data
-   displayElement: string med ID
-   returnButton:boolean true eller false
+## showUser(myUser,displayElement,returnButton)
+    myUser: dataobject med user data
+    displayElement: string med ID
+    returnButton:boolean true eller false
 
 loop der kan finde alle keys i vores data object.
 key og value lægges i HTML
