@@ -15,5 +15,6 @@ loope gennem userdata, og vis fornavn og efternavn i dom element med ID displayE
 loop der kan finde alle keys i vores data object.
 key og value lægges i HTML
 
-byg return button hvis returnButton er true
-vis alle key-value pairs i displayElement
+byg return button hvis returnButton er true callback til en funktion der marker færdig
+
+ vis alle key-value pairs i displayElement
